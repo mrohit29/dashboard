@@ -1,29 +1,39 @@
 {
-  "updated_ist": "2026-12-03T13:13:18.603980+05:30",
+  "updated_ist": "2026-12-03T13:18:27.878774+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
+      "symbol": "AUBANK",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 950.3,
+      "sl": 950.88,
+      "target": 949.15,
+      "risk_pct": 0.06,
+      "candle_time": "2026-12-03 13:10:00"
+    },
+    {
       "symbol": "RELIANCE",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1338.8,
-      "sl": 1338.97,
-      "target": 1338.46,
-      "risk_pct": 0.01,
-      "candle_time": "2026-12-03 13:05:00"
+      "entry": 1336.5,
+      "sl": 1340.47,
+      "target": 1328.56,
+      "risk_pct": 0.3,
+      "candle_time": "2026-12-03 13:10:00"
     },
     {
-      "symbol": "CANBK",
-      "direction": "SHORT",
+      "symbol": "AARTIIND",
+      "direction": "LONG",
       "score": 3,
-      "entry": 128.26,
-      "sl": 128.19,
-      "target": 128.39,
-      "risk_pct": 0.05,
-      "candle_time": "2026-12-03 13:05:00"
+      "entry": 462.1,
+      "sl": 458.32,
+      "target": 469.66,
+      "risk_pct": 0.82,
+      "candle_time": "2026-12-03 13:10:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:05:00"
+  "last_completed_candle": "2026-12-03 13:10:00"
 }
