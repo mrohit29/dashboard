@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-03T12:32:01.071577+05:30",
+  "updated_ist": "2026-12-03T12:37:10.870281+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "CUB",
+      "symbol": "M&MFIN",
       "direction": "SHORT",
       "score": 3,
-      "entry": 222.99,
-      "sl": 223.11,
-      "target": 222.75,
-      "risk_pct": 0.05,
-      "candle_time": "2026-12-03 12:25:00"
+      "entry": 277.35,
+      "sl": 278.99,
+      "target": 274.07,
+      "risk_pct": 0.59,
+      "candle_time": "2026-12-03 12:30:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 12:25:00"
+  "last_completed_candle": "2026-12-03 12:30:00"
 }
