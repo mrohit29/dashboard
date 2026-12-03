@@ -1,19 +1,29 @@
 {
-  "updated_ist": "2026-12-03T11:55:52.619356+05:30",
+  "updated_ist": "2026-12-03T12:01:02.436505+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "AMBUJACEM",
+      "symbol": "SAIL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 370.7,
-      "sl": 371.64,
-      "target": 368.83,
-      "risk_pct": 0.25,
-      "candle_time": "2026-12-03 11:50:00"
+      "entry": 158.77,
+      "sl": 159.8,
+      "target": 156.71,
+      "risk_pct": 0.65,
+      "candle_time": "2026-12-03 11:55:00"
+    },
+    {
+      "symbol": "CONCOR",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 407.55,
+      "sl": 411.21,
+      "target": 400.24,
+      "risk_pct": 0.9,
+      "candle_time": "2026-12-03 11:55:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 11:50:00"
+  "last_completed_candle": "2026-12-03 11:55:00"
 }
