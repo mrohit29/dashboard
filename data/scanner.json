@@ -1,39 +1,59 @@
 {
-  "updated_ist": "2026-12-03T13:49:26.938160+05:30",
+  "updated_ist": "2026-12-03T13:54:36.627266+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "CUB",
+      "symbol": "IDFCFIRSTB",
       "direction": "SHORT",
       "score": 3,
-      "entry": 224.01,
-      "sl": 223.64,
-      "target": 224.75,
-      "risk_pct": 0.16,
-      "candle_time": "2026-12-03 13:40:00"
+      "entry": 85.85,
+      "sl": 85.84,
+      "target": 85.86,
+      "risk_pct": 0.01,
+      "candle_time": "2026-12-03 13:45:00"
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 417.0,
+      "sl": 416.66,
+      "target": 417.68,
+      "risk_pct": 0.08,
+      "candle_time": "2026-12-03 13:45:00"
     },
     {
       "symbol": "FEDERALBNK",
       "direction": "SHORT",
       "score": 3,
-      "entry": 345.9,
+      "entry": 345.7,
       "sl": 347.12,
-      "target": 343.45,
-      "risk_pct": 0.35,
-      "candle_time": "2026-12-03 13:40:00"
+      "target": 342.85,
+      "risk_pct": 0.41,
+      "candle_time": "2026-12-03 13:45:00"
     },
     {
       "symbol": "SBICARD",
       "direction": "SHORT",
       "score": 3,
-      "entry": 562.2,
-      "sl": 565.38,
-      "target": 555.83,
-      "risk_pct": 0.57,
-      "candle_time": "2026-12-03 13:40:00"
+      "entry": 560.0,
+      "sl": 562.88,
+      "target": 554.24,
+      "risk_pct": 0.51,
+      "candle_time": "2026-12-03 13:45:00"
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 28045.0,
+      "sl": 27836.08,
+      "target": 28462.85,
+      "risk_pct": 0.74,
+      "candle_time": "2026-12-03 13:45:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:40:00"
+  "last_completed_candle": "2026-12-03 13:45:00"
 }
