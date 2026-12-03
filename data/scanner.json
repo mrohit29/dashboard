@@ -1,59 +1,8 @@
 {
-  "updated_ist": "2026-12-03T11:40:23.258682+05:30",
+  "updated_ist": "2026-12-03T11:45:33.252694+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "RAMCOCEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 801.7,
-      "sl": 804.1,
-      "target": 796.9,
-      "risk_pct": 0.3,
-      "candle_time": "2026-12-03 11:35:00"
-    },
-    {
-      "symbol": "M&MFIN",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 279.05,
-      "sl": 279.99,
-      "target": 277.17,
-      "risk_pct": 0.34,
-      "candle_time": "2026-12-03 11:35:00"
-    },
-    {
-      "symbol": "RELIANCE",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1336.5,
-      "sl": 1345.87,
-      "target": 1317.75,
-      "risk_pct": 0.7,
-      "candle_time": "2026-12-03 11:35:00"
-    },
-    {
-      "symbol": "SHREECEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 24540.0,
-      "sl": 24712.35,
-      "target": 24195.3,
-      "risk_pct": 0.7,
-      "candle_time": "2026-12-03 11:35:00"
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 371.2,
-      "sl": 373.89,
-      "target": 365.83,
-      "risk_pct": 0.72,
-      "candle_time": "2026-12-03 11:35:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 11:35:00"
+  "last_completed_candle": null
 }
