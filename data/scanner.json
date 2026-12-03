@@ -1,19 +1,29 @@
 {
-  "updated_ist": "2026-12-03T12:52:40.221245+05:30",
+  "updated_ist": "2026-12-03T12:57:49.639882+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "FEDERALBNK",
+      "symbol": "RELIANCE",
       "direction": "SHORT",
       "score": 3,
-      "entry": 346.5,
-      "sl": 347.47,
-      "target": 344.55,
-      "risk_pct": 0.28,
-      "candle_time": "2026-12-03 12:45:00"
+      "entry": 1333.0,
+      "sl": 1338.17,
+      "target": 1322.66,
+      "risk_pct": 0.39,
+      "candle_time": "2026-12-03 12:50:00"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 572.55,
+      "sl": 576.89,
+      "target": 563.87,
+      "risk_pct": 0.76,
+      "candle_time": "2026-12-03 12:50:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 12:45:00"
+  "last_completed_candle": "2026-12-03 12:50:00"
 }
