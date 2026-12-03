@@ -1,49 +1,19 @@
 {
-  "updated_ist": "2026-12-03T11:24:51.989445+05:30",
+  "updated_ist": "2026-12-03T11:30:03.195957+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "RAMCOCEM",
+      "symbol": "BHARTIARTL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 802.0,
-      "sl": 801.85,
-      "target": 802.3,
-      "risk_pct": 0.02,
-      "candle_time": "2026-12-03 11:15:00"
-    },
-    {
-      "symbol": "BRITANNIA",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 4821.1,
-      "sl": 4823.01,
-      "target": 4817.28,
-      "risk_pct": 0.04,
-      "candle_time": "2026-12-03 11:15:00"
-    },
-    {
-      "symbol": "INDIACEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 301.9,
-      "sl": 303.05,
-      "target": 299.6,
-      "risk_pct": 0.38,
-      "candle_time": "2026-12-03 11:15:00"
-    },
-    {
-      "symbol": "M&MFIN",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 279.55,
-      "sl": 280.84,
-      "target": 276.97,
-      "risk_pct": 0.46,
-      "candle_time": "2026-12-03 11:15:00"
+      "entry": 2029.4,
+      "sl": 2028.01,
+      "target": 2032.17,
+      "risk_pct": 0.07,
+      "candle_time": "2026-12-03 11:25:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 11:15:00"
+  "last_completed_candle": "2026-12-03 11:25:00"
 }
