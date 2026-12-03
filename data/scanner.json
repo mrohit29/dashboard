@@ -1,29 +1,39 @@
 {
-  "updated_ist": "2026-12-03T10:43:34.201802+05:30",
+  "updated_ist": "2026-12-03T10:48:43.918007+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "HDFCLIFE",
+      "symbol": "TECHM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 577.0,
-      "sl": 576.74,
-      "target": 577.52,
-      "risk_pct": 0.05,
-      "candle_time": "2026-12-03 10:35:00"
+      "entry": 888.3,
+      "sl": 890.14,
+      "target": 884.61,
+      "risk_pct": 0.21,
+      "candle_time": "2026-12-03 10:40:00"
     },
     {
-      "symbol": "BHARTIARTL",
+      "symbol": "ULTRACEMCO",
       "direction": "SHORT",
       "score": 3,
-      "entry": 2028.1,
-      "sl": 2030.91,
-      "target": 2022.47,
-      "risk_pct": 0.14,
-      "candle_time": "2026-12-03 10:35:00"
+      "entry": 12119.0,
+      "sl": 12156.07,
+      "target": 12044.85,
+      "risk_pct": 0.31,
+      "candle_time": "2026-12-03 10:40:00"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 930.3,
+      "sl": 938.02,
+      "target": 914.86,
+      "risk_pct": 0.83,
+      "candle_time": "2026-12-03 10:40:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 10:35:00"
+  "last_completed_candle": "2026-12-03 10:40:00"
 }
