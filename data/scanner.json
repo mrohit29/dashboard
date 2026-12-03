@@ -1,39 +1,49 @@
 {
-  "updated_ist": "2026-12-03T11:19:42.211136+05:30",
+  "updated_ist": "2026-12-03T11:24:51.989445+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "BHARTIARTL",
+      "symbol": "RAMCOCEM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 2025.0,
-      "sl": 2026.71,
-      "target": 2021.57,
-      "risk_pct": 0.08,
-      "candle_time": "2026-12-03 11:10:00"
+      "entry": 802.0,
+      "sl": 801.85,
+      "target": 802.3,
+      "risk_pct": 0.02,
+      "candle_time": "2026-12-03 11:15:00"
     },
     {
-      "symbol": "ULTRACEMCO",
+      "symbol": "BRITANNIA",
       "direction": "SHORT",
       "score": 3,
-      "entry": 12135.0,
-      "sl": 12153.07,
-      "target": 12098.85,
-      "risk_pct": 0.15,
-      "candle_time": "2026-12-03 11:10:00"
+      "entry": 4821.1,
+      "sl": 4823.01,
+      "target": 4817.28,
+      "risk_pct": 0.04,
+      "candle_time": "2026-12-03 11:15:00"
     },
     {
-      "symbol": "INDUSINDBK",
+      "symbol": "INDIACEM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 924.85,
-      "sl": 928.31,
-      "target": 917.92,
-      "risk_pct": 0.37,
-      "candle_time": "2026-12-03 11:10:00"
+      "entry": 301.9,
+      "sl": 303.05,
+      "target": 299.6,
+      "risk_pct": 0.38,
+      "candle_time": "2026-12-03 11:15:00"
+    },
+    {
+      "symbol": "M&MFIN",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 279.55,
+      "sl": 280.84,
+      "target": 276.97,
+      "risk_pct": 0.46,
+      "candle_time": "2026-12-03 11:15:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 11:10:00"
+  "last_completed_candle": "2026-12-03 11:15:00"
 }
