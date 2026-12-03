@@ -1,29 +1,59 @@
 {
-  "updated_ist": "2026-12-03T13:33:57.527622+05:30",
+  "updated_ist": "2026-12-03T13:39:07.337051+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "RELIANCE",
+      "symbol": "INDUSTOWER",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1338.9,
-      "sl": 1338.47,
-      "target": 1339.76,
-      "risk_pct": 0.03,
-      "candle_time": "2026-12-03 13:25:00"
+      "entry": 375.3,
+      "sl": 374.94,
+      "target": 376.03,
+      "risk_pct": 0.1,
+      "candle_time": "2026-12-03 13:30:00"
+    },
+    {
+      "symbol": "AARTIIND",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 463.95,
+      "sl": 463.32,
+      "target": 465.21,
+      "risk_pct": 0.14,
+      "candle_time": "2026-12-03 13:30:00"
+    },
+    {
+      "symbol": "CONCOR",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 406.5,
+      "sl": 407.95,
+      "target": 403.59,
+      "risk_pct": 0.36,
+      "candle_time": "2026-12-03 13:30:00"
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 1602.0,
+      "sl": 1594.1,
+      "target": 1617.79,
+      "risk_pct": 0.49,
+      "candle_time": "2026-12-03 13:30:00"
     },
     {
       "symbol": "SRF",
       "direction": "LONG",
       "score": 3,
-      "entry": 2640.5,
+      "entry": 2638.9,
       "sl": 2620.19,
-      "target": 2681.12,
-      "risk_pct": 0.77,
-      "candle_time": "2026-12-03 13:25:00"
+      "target": 2676.32,
+      "risk_pct": 0.71,
+      "candle_time": "2026-12-03 13:30:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:25:00"
+  "last_completed_candle": "2026-12-03 13:30:00"
 }
