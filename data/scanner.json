@@ -1,59 +1,49 @@
 {
-  "updated_ist": "2026-12-03T13:54:36.627266+05:30",
+  "updated_ist": "2026-12-03T13:59:46.126168+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "IDFCFIRSTB",
+      "symbol": "GODREJPROP",
       "direction": "SHORT",
       "score": 3,
-      "entry": 85.85,
-      "sl": 85.84,
-      "target": 85.86,
-      "risk_pct": 0.01,
-      "candle_time": "2026-12-03 13:45:00"
+      "entry": 1859.0,
+      "sl": 1861.13,
+      "target": 1854.74,
+      "risk_pct": 0.11,
+      "candle_time": "2026-12-03 13:50:00"
     },
     {
-      "symbol": "JUBLFOOD",
+      "symbol": "ITC",
       "direction": "SHORT",
       "score": 3,
-      "entry": 417.0,
-      "sl": 416.66,
-      "target": 417.68,
-      "risk_pct": 0.08,
-      "candle_time": "2026-12-03 13:45:00"
+      "entry": 300.35,
+      "sl": 300.7,
+      "target": 299.65,
+      "risk_pct": 0.12,
+      "candle_time": "2026-12-03 13:50:00"
     },
     {
       "symbol": "FEDERALBNK",
       "direction": "SHORT",
       "score": 3,
-      "entry": 345.7,
+      "entry": 346.0,
       "sl": 347.12,
-      "target": 342.85,
-      "risk_pct": 0.41,
-      "candle_time": "2026-12-03 13:45:00"
+      "target": 343.75,
+      "risk_pct": 0.32,
+      "candle_time": "2026-12-03 13:50:00"
     },
     {
-      "symbol": "SBICARD",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 560.0,
-      "sl": 562.88,
-      "target": 554.24,
-      "risk_pct": 0.51,
-      "candle_time": "2026-12-03 13:45:00"
-    },
-    {
-      "symbol": "ABBOTINDIA",
+      "symbol": "SRF",
       "direction": "LONG",
       "score": 3,
-      "entry": 28045.0,
-      "sl": 27836.08,
-      "target": 28462.85,
-      "risk_pct": 0.74,
-      "candle_time": "2026-12-03 13:45:00"
+      "entry": 2643.4,
+      "sl": 2634.78,
+      "target": 2660.64,
+      "risk_pct": 0.33,
+      "candle_time": "2026-12-03 13:50:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:45:00"
+  "last_completed_candle": "2026-12-03 13:50:00"
 }
