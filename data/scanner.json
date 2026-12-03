@@ -1,39 +1,8 @@
 {
-  "updated_ist": "2026-12-03T14:10:05.484526+05:30",
+  "updated_ist": "2026-12-03T14:15:15.483969+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "CONCOR",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 406.85,
-      "sl": 407.3,
-      "target": 405.94,
-      "risk_pct": 0.11,
-      "candle_time": "2026-12-03 14:00:00"
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 346.1,
-      "sl": 346.57,
-      "target": 345.15,
-      "risk_pct": 0.14,
-      "candle_time": "2026-12-03 14:05:00"
-    },
-    {
-      "symbol": "ABBOTINDIA",
-      "direction": "LONG",
-      "score": 3,
-      "entry": 28095.0,
-      "sl": 27836.08,
-      "target": 28612.85,
-      "risk_pct": 0.92,
-      "candle_time": "2026-12-03 14:00:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 14:00:00"
+  "last_completed_candle": null
 }
