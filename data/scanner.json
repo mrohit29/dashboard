@@ -1,47 +1,37 @@
 {
-  "updated_ist": "2026-12-03T14:04:55.870725+05:30",
+  "updated_ist": "2026-12-03T14:10:05.484526+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "RELIANCE",
+      "symbol": "CONCOR",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1338.6,
-      "sl": 1340.97,
-      "target": 1333.86,
-      "risk_pct": 0.18,
+      "entry": 406.85,
+      "sl": 407.3,
+      "target": 405.94,
+      "risk_pct": 0.11,
       "candle_time": "2026-12-03 14:00:00"
     },
     {
-      "symbol": "DEEPAKNTR",
-      "direction": "LONG",
-      "score": 3,
-      "entry": 1601.2,
-      "sl": 1597.2,
-      "target": 1609.2,
-      "risk_pct": 0.25,
-      "candle_time": "2026-12-03 13:55:00"
-    },
-    {
-      "symbol": "SBICARD",
+      "symbol": "FEDERALBNK",
       "direction": "SHORT",
       "score": 3,
-      "entry": 561.0,
-      "sl": 562.88,
-      "target": 557.24,
-      "risk_pct": 0.34,
-      "candle_time": "2026-12-03 13:55:00"
+      "entry": 346.1,
+      "sl": 346.57,
+      "target": 345.15,
+      "risk_pct": 0.14,
+      "candle_time": "2026-12-03 14:05:00"
     },
     {
       "symbol": "ABBOTINDIA",
       "direction": "LONG",
       "score": 3,
-      "entry": 28080.0,
+      "entry": 28095.0,
       "sl": 27836.08,
-      "target": 28567.85,
-      "risk_pct": 0.87,
-      "candle_time": "2026-12-03 13:55:00"
+      "target": 28612.85,
+      "risk_pct": 0.92,
+      "candle_time": "2026-12-03 14:00:00"
     }
   ],
   "watchlist_size": 179,
