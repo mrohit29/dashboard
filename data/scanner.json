@@ -1,19 +1,39 @@
 {
-  "updated_ist": "2026-12-03T13:44:17.236266+05:30",
+  "updated_ist": "2026-12-03T13:49:26.938160+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "IDFCFIRSTB",
+      "symbol": "CUB",
       "direction": "SHORT",
       "score": 3,
-      "entry": 85.63,
-      "sl": 85.82,
-      "target": 85.24,
-      "risk_pct": 0.23,
-      "candle_time": "2026-12-03 13:35:00"
+      "entry": 224.01,
+      "sl": 223.64,
+      "target": 224.75,
+      "risk_pct": 0.16,
+      "candle_time": "2026-12-03 13:40:00"
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 345.9,
+      "sl": 347.12,
+      "target": 343.45,
+      "risk_pct": 0.35,
+      "candle_time": "2026-12-03 13:40:00"
+    },
+    {
+      "symbol": "SBICARD",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 562.2,
+      "sl": 565.38,
+      "target": 555.83,
+      "risk_pct": 0.57,
+      "candle_time": "2026-12-03 13:40:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:35:00"
+  "last_completed_candle": "2026-12-03 13:40:00"
 }
