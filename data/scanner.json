@@ -1,19 +1,29 @@
 {
-  "updated_ist": "2026-12-03T13:08:09.071843+05:30",
+  "updated_ist": "2026-12-03T13:13:18.603980+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "INDUSINDBK",
+      "symbol": "RELIANCE",
       "direction": "SHORT",
       "score": 3,
-      "entry": 921.7,
-      "sl": 918.26,
-      "target": 928.58,
-      "risk_pct": 0.37,
-      "candle_time": "2026-12-03 13:00:00"
+      "entry": 1338.8,
+      "sl": 1338.97,
+      "target": 1338.46,
+      "risk_pct": 0.01,
+      "candle_time": "2026-12-03 13:05:00"
+    },
+    {
+      "symbol": "CANBK",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 128.26,
+      "sl": 128.19,
+      "target": 128.39,
+      "risk_pct": 0.05,
+      "candle_time": "2026-12-03 13:05:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 13:00:00"
+  "last_completed_candle": "2026-12-03 13:05:00"
 }
