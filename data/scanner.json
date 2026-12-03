@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-03T10:17:46.094568+05:30",
+  "updated_ist": "2026-12-03T10:22:55.684860+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "DEEPAKNTR",
+      "symbol": "BEL",
       "direction": "LONG",
       "score": 3,
-      "entry": 1602.8,
-      "sl": 1598.8,
-      "target": 1610.8,
-      "risk_pct": 0.25,
-      "candle_time": "2026-12-03 10:10:00"
+      "entry": 427.8,
+      "sl": 425.39,
+      "target": 432.63,
+      "risk_pct": 0.56,
+      "candle_time": "2026-12-03 10:15:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 10:10:00"
+  "last_completed_candle": "2026-12-03 10:15:00"
 }
