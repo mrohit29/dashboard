@@ -1,29 +1,29 @@
 {
-  "updated_ist": "2026-12-03T10:38:24.600703+05:30",
+  "updated_ist": "2026-12-03T10:43:34.201802+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
+      "symbol": "HDFCLIFE",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 577.0,
+      "sl": 576.74,
+      "target": 577.52,
+      "risk_pct": 0.05,
+      "candle_time": "2026-12-03 10:35:00"
+    },
+    {
       "symbol": "BHARTIARTL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 2029.9,
-      "sl": 2029.51,
-      "target": 2030.67,
-      "risk_pct": 0.02,
-      "candle_time": "2026-12-03 10:30:00"
-    },
-    {
-      "symbol": "SAIL",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 160.04,
-      "sl": 160.89,
-      "target": 158.34,
-      "risk_pct": 0.53,
-      "candle_time": "2026-12-03 10:30:00"
+      "entry": 2028.1,
+      "sl": 2030.91,
+      "target": 2022.47,
+      "risk_pct": 0.14,
+      "candle_time": "2026-12-03 10:35:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 10:30:00"
+  "last_completed_candle": "2026-12-03 10:35:00"
 }
