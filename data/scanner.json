@@ -1,29 +1,59 @@
 {
-  "updated_ist": "2026-12-03T11:09:22.788528+05:30",
+  "updated_ist": "2026-12-03T11:14:32.572850+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
+      "symbol": "ITC",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 301.0,
+      "sl": 301.1,
+      "target": 300.8,
+      "risk_pct": 0.03,
+      "candle_time": "2026-12-03 11:05:00"
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 12141.0,
+      "sl": 12129.06,
+      "target": 12164.88,
+      "risk_pct": 0.1,
+      "candle_time": "2026-12-03 11:05:00"
+    },
+    {
       "symbol": "BHARTIARTL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 2025.6,
-      "sl": 2026.01,
-      "target": 2024.77,
-      "risk_pct": 0.02,
-      "candle_time": "2026-12-03 11:00:00"
+      "entry": 2024.5,
+      "sl": 2026.71,
+      "target": 2020.07,
+      "risk_pct": 0.11,
+      "candle_time": "2026-12-03 11:05:00"
     },
     {
-      "symbol": "INDUSINDBK",
+      "symbol": "RAMCOCEM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 926.65,
-      "sl": 928.31,
-      "target": 923.32,
-      "risk_pct": 0.18,
-      "candle_time": "2026-12-03 11:00:00"
+      "entry": 801.1,
+      "sl": 805.2,
+      "target": 792.9,
+      "risk_pct": 0.51,
+      "candle_time": "2026-12-03 11:05:00"
+    },
+    {
+      "symbol": "GLENMARK",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 2946.0,
+      "sl": 2919.04,
+      "target": 2999.92,
+      "risk_pct": 0.92,
+      "candle_time": "2026-12-03 11:05:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 11:00:00"
+  "last_completed_candle": "2026-12-03 11:05:00"
 }
