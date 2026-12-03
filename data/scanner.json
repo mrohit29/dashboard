@@ -1,29 +1,49 @@
 {
-  "updated_ist": "2026-12-03T10:53:53.961109+05:30",
+  "updated_ist": "2026-12-03T10:59:03.609665+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "PFC",
+      "symbol": "AMBUJACEM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 322.75,
-      "sl": 324.11,
-      "target": 320.03,
-      "risk_pct": 0.42,
-      "candle_time": "2026-12-03 10:45:00"
+      "entry": 371.2,
+      "sl": 372.59,
+      "target": 368.43,
+      "risk_pct": 0.37,
+      "candle_time": "2026-12-03 10:50:00"
     },
     {
-      "symbol": "SBIN",
+      "symbol": "BRITANNIA",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1118.4,
-      "sl": 1126.46,
-      "target": 1102.27,
-      "risk_pct": 0.72,
-      "candle_time": "2026-12-03 10:45:00"
+      "entry": 4807.1,
+      "sl": 4832.41,
+      "target": 4756.47,
+      "risk_pct": 0.53,
+      "candle_time": "2026-12-03 10:50:00"
+    },
+    {
+      "symbol": "GRASIM",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 3062.7,
+      "sl": 3083.24,
+      "target": 3021.62,
+      "risk_pct": 0.67,
+      "candle_time": "2026-12-03 10:50:00"
+    },
+    {
+      "symbol": "INDIACEM",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 302.85,
+      "sl": 305.6,
+      "target": 297.34,
+      "risk_pct": 0.91,
+      "candle_time": "2026-12-03 10:50:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 10:45:00"
+  "last_completed_candle": "2026-12-03 10:50:00"
 }
