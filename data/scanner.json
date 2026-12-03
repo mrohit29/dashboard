@@ -1,39 +1,29 @@
 {
-  "updated_ist": "2026-12-03T10:48:43.918007+05:30",
+  "updated_ist": "2026-12-03T10:53:53.961109+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "TECHM",
+      "symbol": "PFC",
       "direction": "SHORT",
       "score": 3,
-      "entry": 888.3,
-      "sl": 890.14,
-      "target": 884.61,
-      "risk_pct": 0.21,
-      "candle_time": "2026-12-03 10:40:00"
+      "entry": 322.75,
+      "sl": 324.11,
+      "target": 320.03,
+      "risk_pct": 0.42,
+      "candle_time": "2026-12-03 10:45:00"
     },
     {
-      "symbol": "ULTRACEMCO",
+      "symbol": "SBIN",
       "direction": "SHORT",
       "score": 3,
-      "entry": 12119.0,
-      "sl": 12156.07,
-      "target": 12044.85,
-      "risk_pct": 0.31,
-      "candle_time": "2026-12-03 10:40:00"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 930.3,
-      "sl": 938.02,
-      "target": 914.86,
-      "risk_pct": 0.83,
-      "candle_time": "2026-12-03 10:40:00"
+      "entry": 1118.4,
+      "sl": 1126.46,
+      "target": 1102.27,
+      "risk_pct": 0.72,
+      "candle_time": "2026-12-03 10:45:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 10:40:00"
+  "last_completed_candle": "2026-12-03 10:45:00"
 }
