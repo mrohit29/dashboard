@@ -1,29 +1,19 @@
 {
-  "updated_ist": "2026-12-03T09:51:57.332857+05:30",
+  "updated_ist": "2026-12-03T09:57:07.159719+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "APOLLOTYRE",
+      "symbol": "CHAMBLFERT",
       "direction": "SHORT",
       "score": 3,
-      "entry": 410.3,
-      "sl": 413.56,
-      "target": 403.79,
-      "risk_pct": 0.79,
-      "candle_time": "2026-12-03 09:45:00"
-    },
-    {
-      "symbol": "ACC",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1209.1,
-      "sl": 1221.11,
-      "target": 1185.08,
-      "risk_pct": 0.99,
-      "candle_time": "2026-12-03 09:45:00"
+      "entry": 355.15,
+      "sl": 356.73,
+      "target": 351.99,
+      "risk_pct": 0.44,
+      "candle_time": "2026-12-03 09:50:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 09:45:00"
+  "last_completed_candle": "2026-12-03 09:50:00"
 }
