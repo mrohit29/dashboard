@@ -1,8 +1,19 @@
 {
-  "updated_ist": "2026-12-04T10:26:27.423523+05:30",
+  "updated_ist": "2026-12-04T10:31:38.188020+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "POWERGRID",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 263.1,
+      "sl": 264.23,
+      "target": 260.84,
+      "risk_pct": 0.43,
+      "candle_time": "2026-12-04 10:25:00"
+    }
+  ],
   "watchlist_size": 179,
-  "last_completed_candle": null
+  "last_completed_candle": "2026-12-04 10:25:00"
 }
