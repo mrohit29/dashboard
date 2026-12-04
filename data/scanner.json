@@ -1,8 +1,29 @@
 {
-  "updated_ist": "2026-12-04T11:12:55.551566+05:30",
+  "updated_ist": "2026-12-04T11:18:05.102865+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "BAJFINANCE",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 1070.0,
+      "sl": 1070.33,
+      "target": 1069.33,
+      "risk_pct": 0.03,
+      "candle_time": "2026-12-04 11:10:00"
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 372.45,
+      "sl": 375.69,
+      "target": 365.97,
+      "risk_pct": 0.87,
+      "candle_time": "2026-12-04 11:10:00"
+    }
+  ],
   "watchlist_size": 179,
-  "last_completed_candle": null
+  "last_completed_candle": "2026-12-04 11:10:00"
 }
