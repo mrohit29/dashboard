@@ -1,29 +1,19 @@
 {
-  "updated_ist": "2026-12-04T13:01:19.610989+05:30",
+  "updated_ist": "2026-12-04T13:06:29.533149+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "ATUL",
+      "symbol": "BATAINDIA",
       "direction": "SHORT",
       "score": 3,
-      "entry": 4973.5,
-      "sl": 4994.0,
-      "target": 4932.51,
-      "risk_pct": 0.41,
-      "candle_time": "2026-12-04 12:50:00"
-    },
-    {
-      "symbol": "DIXON",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 12627.0,
-      "sl": 12723.36,
-      "target": 12434.28,
-      "risk_pct": 0.76,
-      "candle_time": "2026-12-04 12:55:00"
+      "entry": 603.0,
+      "sl": 604.85,
+      "target": 599.3,
+      "risk_pct": 0.31,
+      "candle_time": "2026-12-04 13:00:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:50:00"
+  "last_completed_candle": "2026-12-04 13:00:00"
 }
