@@ -1,29 +1,8 @@
 {
-  "updated_ist": "2026-12-04T12:14:51.851566+05:30",
+  "updated_ist": "2026-12-04T12:20:01.395473+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "ASTRAL",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1224.3,
-      "sl": 1230.01,
-      "target": 1212.87,
-      "risk_pct": 0.47,
-      "candle_time": "2026-12-04 12:05:00"
-    },
-    {
-      "symbol": "ACC",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1190.0,
-      "sl": 1196.6,
-      "target": 1176.8,
-      "risk_pct": 0.55,
-      "candle_time": "2026-12-04 12:05:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:05:00"
+  "last_completed_candle": null
 }
