@@ -1,29 +1,29 @@
 {
-  "updated_ist": "2026-12-04T12:45:50.334072+05:30",
+  "updated_ist": "2026-12-04T12:50:59.882211+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "AXISBANK",
-      "direction": "LONG",
-      "score": 3,
-      "entry": 1456.5,
-      "sl": 1454.87,
-      "target": 1459.76,
-      "risk_pct": 0.11,
-      "candle_time": "2026-12-04 12:40:00"
-    },
-    {
-      "symbol": "CHOLAFIN",
+      "symbol": "POLYCAB",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1739.7,
-      "sl": 1744.97,
-      "target": 1729.16,
-      "risk_pct": 0.3,
-      "candle_time": "2026-12-04 12:40:00"
+      "entry": 7338.0,
+      "sl": 7368.18,
+      "target": 7277.64,
+      "risk_pct": 0.41,
+      "candle_time": "2026-12-04 12:45:00"
+    },
+    {
+      "symbol": "DIXON",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 12664.0,
+      "sl": 12723.36,
+      "target": 12545.28,
+      "risk_pct": 0.47,
+      "candle_time": "2026-12-04 12:45:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:40:00"
+  "last_completed_candle": "2026-12-04 12:45:00"
 }
