@@ -1,29 +1,49 @@
 {
-  "updated_ist": "2026-12-04T12:50:59.882211+05:30",
+  "updated_ist": "2026-12-04T12:56:10.079098+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "POLYCAB",
+      "symbol": "CHOLAFIN",
       "direction": "SHORT",
       "score": 3,
-      "entry": 7338.0,
-      "sl": 7368.18,
-      "target": 7277.64,
+      "entry": 1742.4,
+      "sl": 1744.97,
+      "target": 1737.26,
+      "risk_pct": 0.15,
+      "candle_time": "2026-12-04 12:50:00"
+    },
+    {
+      "symbol": "ATUL",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 4973.5,
+      "sl": 4994.0,
+      "target": 4932.51,
       "risk_pct": 0.41,
-      "candle_time": "2026-12-04 12:45:00"
+      "candle_time": "2026-12-04 12:50:00"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 530.5,
+      "sl": 528.09,
+      "target": 535.33,
+      "risk_pct": 0.46,
+      "candle_time": "2026-12-04 12:50:00"
     },
     {
       "symbol": "DIXON",
       "direction": "SHORT",
       "score": 3,
-      "entry": 12664.0,
+      "entry": 12647.0,
       "sl": 12723.36,
-      "target": 12545.28,
-      "risk_pct": 0.47,
-      "candle_time": "2026-12-04 12:45:00"
+      "target": 12494.28,
+      "risk_pct": 0.6,
+      "candle_time": "2026-12-04 12:50:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:45:00"
+  "last_completed_candle": "2026-12-04 12:50:00"
 }
