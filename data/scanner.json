@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-04T13:58:06.161918+05:30",
+  "updated_ist": "2026-12-04T14:03:15.663411+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
@@ -7,23 +7,33 @@
       "symbol": "BATAINDIA",
       "direction": "SHORT",
       "score": 3,
-      "entry": 600.0,
+      "entry": 599.55,
       "sl": 602.65,
-      "target": 594.7,
-      "risk_pct": 0.44,
-      "candle_time": "2026-12-04 13:50:00"
+      "target": 593.35,
+      "risk_pct": 0.52,
+      "candle_time": "2026-12-04 13:55:00"
     },
     {
-      "symbol": "GLENMARK",
+      "symbol": "PETRONET",
       "direction": "LONG",
       "score": 3,
-      "entry": 2997.0,
-      "sl": 2982.91,
-      "target": 3025.18,
-      "risk_pct": 0.47,
-      "candle_time": "2026-12-04 13:50:00"
+      "entry": 339.55,
+      "sl": 337.23,
+      "target": 344.19,
+      "risk_pct": 0.68,
+      "candle_time": "2026-12-04 13:55:00"
+    },
+    {
+      "symbol": "RBLBANK",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 410.5,
+      "sl": 407.35,
+      "target": 416.81,
+      "risk_pct": 0.77,
+      "candle_time": "2026-12-04 13:55:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 13:50:00"
+  "last_completed_candle": "2026-12-04 13:55:00"
 }
