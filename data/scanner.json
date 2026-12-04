@@ -1,39 +1,59 @@
 {
-  "updated_ist": "2026-12-04T12:04:32.595788+05:30",
+  "updated_ist": "2026-12-04T12:09:42.364389+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "POLYCAB",
+      "symbol": "ACC",
       "direction": "SHORT",
       "score": 3,
-      "entry": 7360.0,
-      "sl": 7414.21,
-      "target": 7251.59,
-      "risk_pct": 0.74,
-      "candle_time": "2026-12-04 11:55:00"
+      "entry": 1192.0,
+      "sl": 1196.6,
+      "target": 1182.8,
+      "risk_pct": 0.39,
+      "candle_time": "2026-12-04 12:00:00"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 147.14,
+      "sl": 147.77,
+      "target": 145.87,
+      "risk_pct": 0.43,
+      "candle_time": "2026-12-04 12:00:00"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 155.59,
+      "sl": 156.34,
+      "target": 154.09,
+      "risk_pct": 0.48,
+      "candle_time": "2026-12-04 12:00:00"
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 367.2,
+      "sl": 369.88,
+      "target": 361.83,
+      "risk_pct": 0.73,
+      "candle_time": "2026-12-04 12:00:00"
     },
     {
       "symbol": "ASTRAL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1227.6,
+      "entry": 1228.1,
       "sl": 1237.52,
-      "target": 1207.76,
-      "risk_pct": 0.81,
-      "candle_time": "2026-12-04 11:55:00"
-    },
-    {
-      "symbol": "TATACHEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 652.7,
-      "sl": 658.13,
-      "target": 641.84,
-      "risk_pct": 0.83,
-      "candle_time": "2026-12-04 11:55:00"
+      "target": 1209.26,
+      "risk_pct": 0.77,
+      "candle_time": "2026-12-04 12:00:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 11:55:00"
+  "last_completed_candle": "2026-12-04 12:00:00"
 }
