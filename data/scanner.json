@@ -1,17 +1,17 @@
 {
-  "updated_ist": "2026-12-04T13:42:37.419316+05:30",
+  "updated_ist": "2026-12-04T13:47:47.054019+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "PETRONET",
+      "symbol": "AXISBANK",
       "direction": "LONG",
       "score": 3,
-      "entry": 336.95,
-      "sl": 335.78,
-      "target": 339.29,
-      "risk_pct": 0.35,
-      "candle_time": "2026-12-04 13:35:00"
+      "entry": 1451.1,
+      "sl": 1451.97,
+      "target": 1449.35,
+      "risk_pct": 0.06,
+      "candle_time": "2026-12-04 13:40:00"
     },
     {
       "symbol": "ACC",
@@ -21,9 +21,29 @@
       "sl": 1192.6,
       "target": 1169.81,
       "risk_pct": 0.64,
-      "candle_time": "2026-12-04 13:35:00"
+      "candle_time": "2026-12-04 13:40:00"
+    },
+    {
+      "symbol": "PETRONET",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 338.05,
+      "sl": 335.78,
+      "target": 342.59,
+      "risk_pct": 0.67,
+      "candle_time": "2026-12-04 13:40:00"
+    },
+    {
+      "symbol": "GLENMARK",
+      "direction": "LONG",
+      "score": 3,
+      "entry": 2988.4,
+      "sl": 2967.12,
+      "target": 3030.97,
+      "risk_pct": 0.71,
+      "candle_time": "2026-12-04 13:40:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 13:35:00"
+  "last_completed_candle": "2026-12-04 13:40:00"
 }
