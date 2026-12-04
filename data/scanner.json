@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-04T10:31:38.188020+05:30",
+  "updated_ist": "2026-12-04T10:36:47.600204+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "POWERGRID",
+      "symbol": "CROMPTON",
       "direction": "SHORT",
       "score": 3,
-      "entry": 263.1,
-      "sl": 264.23,
-      "target": 260.84,
-      "risk_pct": 0.43,
-      "candle_time": "2026-12-04 10:25:00"
+      "entry": 190.99,
+      "sl": 190.77,
+      "target": 191.44,
+      "risk_pct": 0.12,
+      "candle_time": "2026-12-04 10:30:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 10:25:00"
+  "last_completed_candle": "2026-12-04 10:30:00"
 }
