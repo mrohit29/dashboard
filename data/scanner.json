@@ -1,49 +1,29 @@
 {
-  "updated_ist": "2026-12-04T12:25:12.042365+05:30",
+  "updated_ist": "2026-12-04T12:30:21.656860+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "ATUL",
+      "symbol": "CHOLAFIN",
       "direction": "SHORT",
       "score": 3,
-      "entry": 4979.5,
-      "sl": 4989.99,
-      "target": 4958.51,
-      "risk_pct": 0.21,
-      "candle_time": "2026-12-04 12:20:00"
+      "entry": 1741.7,
+      "sl": 1746.47,
+      "target": 1732.15,
+      "risk_pct": 0.27,
+      "candle_time": "2026-12-04 12:25:00"
     },
     {
-      "symbol": "BAJAJFINSV",
+      "symbol": "ULTRACEMCO",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1777.1,
-      "sl": 1783.19,
-      "target": 1764.92,
-      "risk_pct": 0.34,
-      "candle_time": "2026-12-04 12:20:00"
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 365.55,
-      "sl": 367.18,
-      "target": 362.28,
-      "risk_pct": 0.45,
-      "candle_time": "2026-12-04 12:20:00"
-    },
-    {
-      "symbol": "SAIL",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 156.93,
-      "sl": 157.65,
-      "target": 155.49,
-      "risk_pct": 0.46,
-      "candle_time": "2026-12-04 12:20:00"
+      "entry": 11957.0,
+      "sl": 12020.01,
+      "target": 11830.99,
+      "risk_pct": 0.53,
+      "candle_time": "2026-12-04 12:25:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:20:00"
+  "last_completed_candle": "2026-12-04 12:25:00"
 }
