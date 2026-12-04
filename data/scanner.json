@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-04T13:27:07.911909+05:30",
+  "updated_ist": "2026-12-04T13:32:17.769777+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "CUB",
-      "direction": "SHORT",
+      "symbol": "BANKBARODA",
+      "direction": "LONG",
       "score": 3,
-      "entry": 212.1,
-      "sl": 214.03,
-      "target": 208.25,
-      "risk_pct": 0.91,
-      "candle_time": "2026-12-04 13:20:00"
+      "entry": 286.05,
+      "sl": 285.01,
+      "target": 288.14,
+      "risk_pct": 0.36,
+      "candle_time": "2026-12-04 13:25:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 13:20:00"
+  "last_completed_candle": "2026-12-04 13:25:00"
 }
