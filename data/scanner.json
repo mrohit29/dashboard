@@ -1,59 +1,29 @@
 {
-  "updated_ist": "2026-12-04T12:09:42.364389+05:30",
+  "updated_ist": "2026-12-04T12:14:51.851566+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "ACC",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1192.0,
-      "sl": 1196.6,
-      "target": 1182.8,
-      "risk_pct": 0.39,
-      "candle_time": "2026-12-04 12:00:00"
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 147.14,
-      "sl": 147.77,
-      "target": 145.87,
-      "risk_pct": 0.43,
-      "candle_time": "2026-12-04 12:00:00"
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 155.59,
-      "sl": 156.34,
-      "target": 154.09,
-      "risk_pct": 0.48,
-      "candle_time": "2026-12-04 12:00:00"
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 367.2,
-      "sl": 369.88,
-      "target": 361.83,
-      "risk_pct": 0.73,
-      "candle_time": "2026-12-04 12:00:00"
-    },
-    {
       "symbol": "ASTRAL",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1228.1,
-      "sl": 1237.52,
-      "target": 1209.26,
-      "risk_pct": 0.77,
-      "candle_time": "2026-12-04 12:00:00"
+      "entry": 1224.3,
+      "sl": 1230.01,
+      "target": 1212.87,
+      "risk_pct": 0.47,
+      "candle_time": "2026-12-04 12:05:00"
+    },
+    {
+      "symbol": "ACC",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 1190.0,
+      "sl": 1196.6,
+      "target": 1176.8,
+      "risk_pct": 0.55,
+      "candle_time": "2026-12-04 12:05:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:00:00"
+  "last_completed_candle": "2026-12-04 12:05:00"
 }
