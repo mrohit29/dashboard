@@ -1,8 +1,19 @@
 {
-  "updated_ist": "2026-12-04T11:33:33.822538+05:30",
+  "updated_ist": "2026-12-04T11:38:44.425819+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "INDUSTOWER",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 372.0,
+      "sl": 375.69,
+      "target": 364.62,
+      "risk_pct": 0.99,
+      "candle_time": "2026-12-04 11:30:00"
+    }
+  ],
   "watchlist_size": 179,
-  "last_completed_candle": null
+  "last_completed_candle": "2026-12-04 11:30:00"
 }
