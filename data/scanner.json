@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-04T14:23:53.643586+05:30",
+  "updated_ist": "2026-12-04T14:29:03.604584+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "BANDHANBNK",
+      "symbol": "BATAINDIA",
       "direction": "SHORT",
       "score": 3,
-      "entry": 156.63,
-      "sl": 157.47,
-      "target": 154.95,
-      "risk_pct": 0.54,
-      "candle_time": "2026-12-04 14:15:00"
+      "entry": 600.0,
+      "sl": 601.2,
+      "target": 597.6,
+      "risk_pct": 0.2,
+      "candle_time": "2026-12-04 14:20:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 14:15:00"
+  "last_completed_candle": "2026-12-04 14:20:00"
 }
