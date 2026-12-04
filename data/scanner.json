@@ -1,19 +1,29 @@
 {
-  "updated_ist": "2026-12-04T13:32:17.769777+05:30",
+  "updated_ist": "2026-12-04T13:37:27.720066+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "BANKBARODA",
-      "direction": "LONG",
+      "symbol": "AMBUJACEM",
+      "direction": "SHORT",
       "score": 3,
-      "entry": 286.05,
-      "sl": 285.01,
-      "target": 288.14,
-      "risk_pct": 0.36,
-      "candle_time": "2026-12-04 13:25:00"
+      "entry": 365.3,
+      "sl": 367.08,
+      "target": 361.73,
+      "risk_pct": 0.49,
+      "candle_time": "2026-12-04 13:30:00"
+    },
+    {
+      "symbol": "ACC",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 1185.0,
+      "sl": 1192.6,
+      "target": 1169.81,
+      "risk_pct": 0.64,
+      "candle_time": "2026-12-04 13:30:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 13:25:00"
+  "last_completed_candle": "2026-12-04 13:30:00"
 }
