@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "live",
-    "last_updated_utc": "2026-12-03T15:58:17.280175Z",
+    "last_updated_utc": "2026-12-04T21:32:40.558581Z",
     "sources": [
       "NSE FII/FPI & DII trading activity (provisional)",
       "NSE CM-UDiFF bhavcopy",
@@ -10,216 +10,48 @@
   },
   "weeks": [
     {
-      "week_ending": "2026-11-06",
-      "fii": 45960.02,
-      "dii": -24196.52,
-      "sessions": 5
-    },
-    {
-      "week_ending": "2026-11-13",
-      "fii": 33342.450000000004,
-      "dii": -24892.12,
-      "sessions": 5
-    },
-    {
-      "week_ending": "2026-11-20",
-      "fii": 32646.670000000002,
-      "dii": -12698.39,
-      "sessions": 5
-    },
-    {
-      "week_ending": "2026-11-27",
-      "fii": 17629.73,
-      "dii": 6332.900000000001,
-      "sessions": 4
-    },
-    {
       "week_ending": "2026-12-04",
-      "fii": 6305.37,
-      "dii": -2305.55,
-      "sessions": 1
+      "fii": 340.07000000000016,
+      "dii": 2909.89,
+      "sessions": 4
     }
   ],
   "daily": [
     {
-      "date": "30-Nov-2026",
-      "fii_buy": 75861.33,
-      "fii_sell": 69555.96,
-      "fii_net": 6305.37,
-      "dii_buy": 21393.33,
-      "dii_sell": 23698.88,
-      "dii_net": -2305.55
+      "date": "04-Dec-2026",
+      "fii_buy": 12452.48,
+      "fii_sell": 12908.79,
+      "fii_net": -456.31,
+      "dii_buy": 16147.01,
+      "dii_sell": 15403.82,
+      "dii_net": 743.19
     },
     {
-      "date": "27-Nov-2026",
-      "fii_buy": 14259.45,
-      "fii_sell": 12625.12,
-      "fii_net": 1634.33,
-      "dii_buy": 17263.65,
-      "dii_sell": 17820.07,
-      "dii_net": -556.42
+      "date": "03-Dec-2026",
+      "fii_buy": 12994.81,
+      "fii_sell": 14090.89,
+      "fii_net": -1096.08,
+      "dii_buy": 16532.23,
+      "dii_sell": 16514.2,
+      "dii_net": 18.03
     },
     {
-      "date": "26-Nov-2026",
-      "fii_buy": 17879.74,
-      "fii_sell": 12036.41,
-      "fii_net": 5843.33,
-      "dii_buy": 24352.87,
-      "dii_sell": 18722.15,
-      "dii_net": 5630.72
+      "date": "02-Dec-2026",
+      "fii_buy": 18495.01,
+      "fii_sell": 17206.61,
+      "fii_net": 1288.4,
+      "dii_buy": 17077.29,
+      "dii_sell": 14809.26,
+      "dii_net": 2268.03
     },
     {
-      "date": "25-Nov-2026",
-      "fii_buy": 24309.87,
-      "fii_sell": 19830.79,
-      "fii_net": 4479.08,
-      "dii_buy": 22379.82,
-      "dii_sell": 18361.1,
-      "dii_net": 4018.72
-    },
-    {
-      "date": "23-Nov-2026",
-      "fii_buy": 23473.67,
-      "fii_sell": 17800.68,
-      "fii_net": 5672.99,
-      "dii_buy": 16505.75,
-      "dii_sell": 19265.87,
-      "dii_net": -2760.12
-    },
-    {
-      "date": "20-Nov-2026",
-      "fii_buy": 23596.4,
-      "fii_sell": 13287.98,
-      "fii_net": 10308.42,
-      "dii_buy": 18492.63,
-      "dii_sell": 23352.43,
-      "dii_net": -4859.8
-    },
-    {
-      "date": "19-Nov-2026",
-      "fii_buy": 20706.95,
-      "fii_sell": 13295.54,
-      "fii_net": 7411.41,
-      "dii_buy": 17651.5,
-      "dii_sell": 19008.07,
-      "dii_net": -1356.57
-    },
-    {
-      "date": "18-Nov-2026",
-      "fii_buy": 17913.16,
-      "fii_sell": 12046.38,
-      "fii_net": 5866.78,
-      "dii_buy": 14602.25,
-      "dii_sell": 17762.15,
-      "dii_net": -3159.9
-    },
-    {
-      "date": "17-Nov-2026",
-      "fii_buy": 19930.98,
-      "fii_sell": 15735.6,
-      "fii_net": 4195.38,
-      "dii_buy": 14903.8,
-      "dii_sell": 14706.87,
-      "dii_net": 196.93
-    },
-    {
-      "date": "16-Nov-2026",
-      "fii_buy": 15636.88,
-      "fii_sell": 10772.2,
-      "fii_net": 4864.68,
-      "dii_buy": 11752.03,
-      "dii_sell": 15271.08,
-      "dii_net": -3519.05
-    },
-    {
-      "date": "13-Nov-2026",
-      "fii_buy": 18339.57,
-      "fii_sell": 12603.02,
-      "fii_net": 5736.55,
-      "dii_buy": 11745.95,
-      "dii_sell": 13999.53,
-      "dii_net": -2253.58
-    },
-    {
-      "date": "12-Nov-2026",
-      "fii_buy": 20273.32,
-      "fii_sell": 12442.72,
-      "fii_net": 7830.6,
-      "dii_buy": 15855.13,
-      "dii_sell": 22186.3,
-      "dii_net": -6331.17
-    },
-    {
-      "date": "11-Nov-2026",
-      "fii_buy": 30087.21,
-      "fii_sell": 17523.88,
-      "fii_net": 12563.33,
-      "dii_buy": 19704.39,
-      "dii_sell": 28138.92,
-      "dii_net": -8434.53
-    },
-    {
-      "date": "09-Nov-2026",
-      "fii_buy": 20310.99,
-      "fii_sell": 13098.77,
-      "fii_net": 7212.22,
-      "dii_buy": 12764.97,
-      "dii_sell": 19937.5,
-      "dii_net": -7172.53
-    },
-    {
-      "date": "08-Nov-2026",
-      "fii_buy": 52.39,
-      "fii_sell": 52.64,
-      "fii_net": -0.25,
-      "dii_buy": 331.11,
-      "dii_sell": 1031.42,
-      "dii_net": -700.31
-    },
-    {
-      "date": "06-Nov-2026",
-      "fii_buy": 30455.63,
-      "fii_sell": 16705.81,
-      "fii_net": 13749.82,
-      "dii_buy": 18084.32,
-      "dii_sell": 24053.02,
-      "dii_net": -5968.7
-    },
-    {
-      "date": "05-Nov-2026",
-      "fii_buy": 31797.86,
-      "fii_sell": 16823.18,
-      "fii_net": 14974.68,
-      "dii_buy": 22168.28,
-      "dii_sell": 32612.82,
-      "dii_net": -10444.54
-    },
-    {
-      "date": "04-Nov-2026",
-      "fii_buy": 21607.38,
-      "fii_sell": 14323.35,
-      "fii_net": 7284.03,
-      "dii_buy": 16392.82,
-      "dii_sell": 20105.05,
-      "dii_net": -3712.23
-    },
-    {
-      "date": "03-Nov-2026",
-      "fii_buy": 20970.51,
-      "fii_sell": 14133.7,
-      "fii_net": 6836.81,
-      "dii_buy": 16723.91,
-      "dii_sell": 20402.76,
-      "dii_net": -3678.85
-    },
-    {
-      "date": "02-Nov-2026",
-      "fii_buy": 16499.46,
-      "fii_sell": 13384.78,
-      "fii_net": 3114.68,
-      "dii_buy": 14988.48,
-      "dii_sell": 15380.68,
-      "dii_net": -392.2
+      "date": "01-Dec-2026",
+      "fii_buy": 18270.23,
+      "fii_sell": 17666.17,
+      "fii_net": 604.06,
+      "dii_buy": 16116.61,
+      "dii_sell": 16235.97,
+      "dii_net": -119.36
     }
   ]
 }
