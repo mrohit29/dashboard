@@ -1,29 +1,8 @@
 {
-  "updated_ist": "2026-12-04T12:30:21.656860+05:30",
+  "updated_ist": "2026-12-04T12:35:31.348988+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "CHOLAFIN",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1741.7,
-      "sl": 1746.47,
-      "target": 1732.15,
-      "risk_pct": 0.27,
-      "candle_time": "2026-12-04 12:25:00"
-    },
-    {
-      "symbol": "ULTRACEMCO",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 11957.0,
-      "sl": 12020.01,
-      "target": 11830.99,
-      "risk_pct": 0.53,
-      "candle_time": "2026-12-04 12:25:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-04 12:25:00"
+  "last_completed_candle": null
 }
