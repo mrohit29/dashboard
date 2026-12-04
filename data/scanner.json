@@ -1,49 +1,8 @@
 {
-  "updated_ist": "2026-12-03T14:20:25.264427+05:30",
+  "updated_ist": "2026-12-04T10:26:27.423523+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "INDUSINDBK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 921.7,
-      "sl": 925.61,
-      "target": 913.87,
-      "risk_pct": 0.42,
-      "candle_time": "2026-12-03 14:15:00"
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 344.55,
-      "sl": 346.67,
-      "target": 340.3,
-      "risk_pct": 0.62,
-      "candle_time": "2026-12-03 14:15:00"
-    },
-    {
-      "symbol": "BIOCON",
-      "direction": "LONG",
-      "score": 3,
-      "entry": 376.65,
-      "sl": 374.01,
-      "target": 381.92,
-      "risk_pct": 0.7,
-      "candle_time": "2026-12-03 14:15:00"
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "direction": "LONG",
-      "score": 3,
-      "entry": 1870.6,
-      "sl": 1854.67,
-      "target": 1902.46,
-      "risk_pct": 0.85,
-      "candle_time": "2026-12-03 14:15:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-03 14:15:00"
+  "last_completed_candle": null
 }
