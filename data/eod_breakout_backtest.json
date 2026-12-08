@@ -1,5 +1,5 @@
 {
-  "generated_from_latest_session": "2026-12-07",
+  "generated_from_latest_session": "2026-12-08",
   "source": "NSE CM UDiFF final bhavcopy history",
   "signal_definition": "Close above the highest high in the prior 21/63/126/252 sessions, with volume >=1.5x prior 20-session average.",
   "forward_horizons_sessions": [
@@ -9,134 +9,134 @@
   ],
   "price_adjustment": "Raw bhavcopy prices; corporate actions such as splits and bonuses are not adjusted.",
   "methodology_note": "Only future sessions after the signal date are used. Incomplete forward windows are excluded from that horizon's sample. Historical performance is descriptive, not predictive.",
-  "event_count": 20457,
+  "event_count": 20565,
   "summary": {
     "1_month": {
       "5_sessions": {
-        "sample_size": 11434,
-        "win_rate_pct": 45.87,
-        "average_return_pct": -0.448,
-        "median_return_pct": -0.52,
-        "average_mfe_pct": 5.41,
-        "average_mae_pct": -4.97,
-        "failure_rate_below_resistance_pct": 53.01,
-        "retest_held_rate_pct": 64.15
+        "sample_size": 11518,
+        "win_rate_pct": 45.82,
+        "average_return_pct": -0.458,
+        "median_return_pct": -0.526,
+        "average_mfe_pct": 5.408,
+        "average_mae_pct": -4.974,
+        "failure_rate_below_resistance_pct": 53.0,
+        "retest_held_rate_pct": 64.08
       },
       "10_sessions": {
-        "sample_size": 11227,
-        "win_rate_pct": 45.08,
-        "average_return_pct": -0.645,
+        "sample_size": 11311,
+        "win_rate_pct": 45.04,
+        "average_return_pct": -0.66,
         "median_return_pct": -0.879,
-        "average_mfe_pct": 7.306,
-        "average_mae_pct": -6.75,
-        "failure_rate_below_resistance_pct": 62.85,
-        "retest_held_rate_pct": 71.55
+        "average_mfe_pct": 7.291,
+        "average_mae_pct": -6.752,
+        "failure_rate_below_resistance_pct": 63.0,
+        "retest_held_rate_pct": 71.58
       },
       "20_sessions": {
-        "sample_size": 10500,
-        "win_rate_pct": 41.69,
-        "average_return_pct": -1.229,
-        "median_return_pct": -2.138,
-        "average_mfe_pct": 10.078,
-        "average_mae_pct": -9.35,
-        "failure_rate_below_resistance_pct": 73.09,
-        "retest_held_rate_pct": 78.2
+        "sample_size": 10670,
+        "win_rate_pct": 42.06,
+        "average_return_pct": -1.183,
+        "median_return_pct": -2.064,
+        "average_mfe_pct": 10.046,
+        "average_mae_pct": -9.29,
+        "failure_rate_below_resistance_pct": 72.54,
+        "retest_held_rate_pct": 78.09
       }
     },
     "3_month": {
       "5_sessions": {
-        "sample_size": 5237,
-        "win_rate_pct": 47.09,
-        "average_return_pct": -0.377,
-        "median_return_pct": -0.394,
-        "average_mfe_pct": 5.742,
-        "average_mae_pct": -5.377,
-        "failure_rate_below_resistance_pct": 53.08,
-        "retest_held_rate_pct": 64.56
+        "sample_size": 5277,
+        "win_rate_pct": 47.02,
+        "average_return_pct": -0.378,
+        "median_return_pct": -0.405,
+        "average_mfe_pct": 5.736,
+        "average_mae_pct": -5.368,
+        "failure_rate_below_resistance_pct": 53.12,
+        "retest_held_rate_pct": 64.53
       },
       "10_sessions": {
-        "sample_size": 5126,
+        "sample_size": 5173,
         "win_rate_pct": 46.88,
-        "average_return_pct": -0.545,
-        "median_return_pct": -0.625,
-        "average_mfe_pct": 7.853,
-        "average_mae_pct": -7.206,
-        "failure_rate_below_resistance_pct": 62.17,
-        "retest_held_rate_pct": 71.81
+        "average_return_pct": -0.549,
+        "median_return_pct": -0.615,
+        "average_mfe_pct": 7.822,
+        "average_mae_pct": -7.187,
+        "failure_rate_below_resistance_pct": 62.4,
+        "retest_held_rate_pct": 71.87
       },
       "20_sessions": {
-        "sample_size": 4880,
-        "win_rate_pct": 44.3,
-        "average_return_pct": -0.588,
-        "median_return_pct": -1.593,
-        "average_mfe_pct": 10.984,
-        "average_mae_pct": -9.742,
-        "failure_rate_below_resistance_pct": 72.01,
-        "retest_held_rate_pct": 78.42
+        "sample_size": 4912,
+        "win_rate_pct": 44.52,
+        "average_return_pct": -0.553,
+        "median_return_pct": -1.498,
+        "average_mfe_pct": 10.982,
+        "average_mae_pct": -9.71,
+        "failure_rate_below_resistance_pct": 71.76,
+        "retest_held_rate_pct": 78.46
       }
     },
     "6_month": {
       "5_sessions": {
-        "sample_size": 2920,
-        "win_rate_pct": 47.29,
-        "average_return_pct": -0.231,
-        "median_return_pct": -0.376,
-        "average_mfe_pct": 5.897,
-        "average_mae_pct": -5.138,
-        "failure_rate_below_resistance_pct": 51.75,
-        "retest_held_rate_pct": 63.49
+        "sample_size": 2946,
+        "win_rate_pct": 47.32,
+        "average_return_pct": -0.222,
+        "median_return_pct": -0.365,
+        "average_mfe_pct": 5.894,
+        "average_mae_pct": -5.126,
+        "failure_rate_below_resistance_pct": 51.66,
+        "retest_held_rate_pct": 63.48
       },
       "10_sessions": {
-        "sample_size": 2850,
+        "sample_size": 2885,
         "win_rate_pct": 48.77,
-        "average_return_pct": -0.095,
-        "median_return_pct": -0.273,
-        "average_mfe_pct": 8.037,
-        "average_mae_pct": -6.848,
-        "failure_rate_below_resistance_pct": 60.25,
-        "retest_held_rate_pct": 71.44
+        "average_return_pct": -0.096,
+        "median_return_pct": -0.257,
+        "average_mfe_pct": 7.996,
+        "average_mae_pct": -6.823,
+        "failure_rate_below_resistance_pct": 60.55,
+        "retest_held_rate_pct": 71.54
       },
       "20_sessions": {
-        "sample_size": 2681,
-        "win_rate_pct": 47.74,
-        "average_return_pct": 0.142,
-        "median_return_pct": -0.646,
-        "average_mfe_pct": 11.235,
-        "average_mae_pct": -9.169,
-        "failure_rate_below_resistance_pct": 69.75,
-        "retest_held_rate_pct": 78.25
+        "sample_size": 2699,
+        "win_rate_pct": 47.94,
+        "average_return_pct": 0.182,
+        "median_return_pct": -0.546,
+        "average_mfe_pct": 11.229,
+        "average_mae_pct": -9.137,
+        "failure_rate_below_resistance_pct": 69.54,
+        "retest_held_rate_pct": 78.29
       }
     },
     "1_year": {
       "5_sessions": {
-        "sample_size": 317,
-        "win_rate_pct": 40.06,
-        "average_return_pct": -1.422,
-        "median_return_pct": -1.076,
-        "average_mfe_pct": 4.757,
-        "average_mae_pct": -5.879,
-        "failure_rate_below_resistance_pct": 58.68,
-        "retest_held_rate_pct": 68.14
+        "sample_size": 338,
+        "win_rate_pct": 39.94,
+        "average_return_pct": -1.35,
+        "median_return_pct": -1.081,
+        "average_mfe_pct": 4.783,
+        "average_mae_pct": -5.775,
+        "failure_rate_below_resistance_pct": 57.99,
+        "retest_held_rate_pct": 68.05
       },
       "10_sessions": {
-        "sample_size": 282,
-        "win_rate_pct": 42.55,
-        "average_return_pct": -2.203,
-        "median_return_pct": -1.42,
-        "average_mfe_pct": 5.969,
-        "average_mae_pct": -7.96,
-        "failure_rate_below_resistance_pct": 69.5,
-        "retest_held_rate_pct": 75.18
+        "sample_size": 296,
+        "win_rate_pct": 42.23,
+        "average_return_pct": -2.167,
+        "median_return_pct": -1.222,
+        "average_mfe_pct": 5.873,
+        "average_mae_pct": -7.873,
+        "failure_rate_below_resistance_pct": 69.93,
+        "retest_held_rate_pct": 76.01
       },
       "20_sessions": {
-        "sample_size": 186,
-        "win_rate_pct": 38.17,
-        "average_return_pct": -5.133,
-        "median_return_pct": -6.216,
-        "average_mfe_pct": 8.789,
-        "average_mae_pct": -13.317,
-        "failure_rate_below_resistance_pct": 79.57,
-        "retest_held_rate_pct": 80.65
+        "sample_size": 196,
+        "win_rate_pct": 39.8,
+        "average_return_pct": -4.638,
+        "median_return_pct": -5.132,
+        "average_mfe_pct": 8.78,
+        "average_mae_pct": -12.867,
+        "failure_rate_below_resistance_pct": 78.06,
+        "retest_held_rate_pct": 80.61
       }
     }
   }
