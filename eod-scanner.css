@@ -148,3 +148,39 @@ select:focus,button:focus{outline:3px solid rgba(59,130,246,.18);outline-offset:
   .controls{align-items:stretch}
   .controls label,.controls select{width:100%}
 }
+
+
+/* EOD scanner: freeze the stock column during horizontal scrolling and keep
+   the table header visible while the table's data area scrolls vertically. */
+.table-wrap{
+  position:relative;
+  overflow:auto;
+  max-height:min(72vh,780px);
+  isolation:isolate;
+  scrollbar-gutter:stable;
+}
+.table-wrap table{min-width:1100px;width:max-content;border-collapse:separate;border-spacing:0}
+.table-wrap thead th{
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:#edf3fc;
+  box-shadow:0 1px 0 #dfe6ef;
+}
+.table-wrap thead th:first-child,
+.table-wrap tbody td:first-child{
+  position:sticky;
+  left:0;
+  min-width:150px;
+  z-index:4;
+  background:#fff;
+  box-shadow:2px 0 5px rgba(30,55,90,.08);
+}
+.table-wrap thead th:first-child{
+  top:0;
+  left:0;
+  z-index:7;
+  background:#eaf1fb;
+}
+.table-wrap tbody tr:nth-child(even) td:first-child{background:#fbfcfe}
+.table-wrap tbody tr:hover td:first-child{background:#eff6ff}
