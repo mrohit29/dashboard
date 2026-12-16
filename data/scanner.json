@@ -1,29 +1,8 @@
 {
-  "updated_ist": "2026-12-16T09:57:32.790911+05:30",
+  "updated_ist": "2026-12-16T10:02:44.519892+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [
-    {
-      "symbol": "BANDHANBNK",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 150.34,
-      "sl": 151.13,
-      "target": 148.77,
-      "risk_pct": 0.52,
-      "candle_time": "2026-12-16 09:50:00"
-    },
-    {
-      "symbol": "PAGEIND",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 30940.0,
-      "sl": 31145.56,
-      "target": 30528.87,
-      "risk_pct": 0.66,
-      "candle_time": "2026-12-16 09:50:00"
-    }
-  ],
+  "signals": [],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-16 09:50:00"
+  "last_completed_candle": null
 }
