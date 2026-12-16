@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-16T10:18:21.146695+05:30",
+  "updated_ist": "2026-12-16T10:23:33.334935+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "ACC",
+      "symbol": "AMBUJACEM",
       "direction": "SHORT",
       "score": 3,
-      "entry": 1141.0,
-      "sl": 1142.87,
-      "target": 1137.26,
-      "risk_pct": 0.16,
-      "candle_time": "2026-12-16 10:10:00"
+      "entry": 351.55,
+      "sl": 353.33,
+      "target": 348.0,
+      "risk_pct": 0.51,
+      "candle_time": "2026-12-16 10:15:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-16 10:10:00"
+  "last_completed_candle": "2026-12-16 10:15:00"
 }
