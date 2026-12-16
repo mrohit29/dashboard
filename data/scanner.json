@@ -1,19 +1,19 @@
 {
-  "updated_ist": "2026-12-16T10:49:37.152647+05:30",
+  "updated_ist": "2026-12-16T10:54:48.974742+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "SUNPHARMA",
-      "direction": "LONG",
+      "symbol": "SBIN",
+      "direction": "SHORT",
       "score": 3,
-      "entry": 2051.5,
-      "sl": 2034.18,
-      "target": 2086.14,
-      "risk_pct": 0.84,
-      "candle_time": "2026-12-16 10:40:00"
+      "entry": 1097.0,
+      "sl": 1103.25,
+      "target": 1084.5,
+      "risk_pct": 0.57,
+      "candle_time": "2026-12-16 10:45:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-16 10:40:00"
+  "last_completed_candle": "2026-12-16 10:45:00"
 }
