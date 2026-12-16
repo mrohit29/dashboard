@@ -1,29 +1,19 @@
 {
-  "updated_ist": "2026-12-16T10:44:24.917759+05:30",
+  "updated_ist": "2026-12-16T10:49:37.152647+05:30",
   "status": "live",
   "market_regime": "BEARISH",
   "signals": [
     {
-      "symbol": "PIIND",
-      "direction": "SHORT",
+      "symbol": "SUNPHARMA",
+      "direction": "LONG",
       "score": 3,
-      "entry": 1304.9,
-      "sl": 1310.65,
-      "target": 1293.39,
-      "risk_pct": 0.44,
-      "candle_time": "2026-12-16 10:35:00"
-    },
-    {
-      "symbol": "UNITDSPR",
-      "direction": "SHORT",
-      "score": 3,
-      "entry": 1387.1,
-      "sl": 1394.4,
-      "target": 1372.51,
-      "risk_pct": 0.53,
-      "candle_time": "2026-12-16 10:35:00"
+      "entry": 2051.5,
+      "sl": 2034.18,
+      "target": 2086.14,
+      "risk_pct": 0.84,
+      "candle_time": "2026-12-16 10:40:00"
     }
   ],
   "watchlist_size": 179,
-  "last_completed_candle": "2026-12-16 10:35:00"
+  "last_completed_candle": "2026-12-16 10:40:00"
 }
