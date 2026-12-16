@@ -1,8 +1,29 @@
 {
-  "updated_ist": "2026-12-16T10:02:44.519892+05:30",
+  "updated_ist": "2026-12-16T10:07:56.283852+05:30",
   "status": "live",
   "market_regime": "BEARISH",
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "AMBUJACEM",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 351.9,
+      "sl": 353.33,
+      "target": 349.05,
+      "risk_pct": 0.41,
+      "candle_time": "2026-12-16 10:00:00"
+    },
+    {
+      "symbol": "INDIAMART",
+      "direction": "SHORT",
+      "score": 3,
+      "entry": 1460.5,
+      "sl": 1471.84,
+      "target": 1437.83,
+      "risk_pct": 0.78,
+      "candle_time": "2026-12-16 10:00:00"
+    }
+  ],
   "watchlist_size": 179,
-  "last_completed_candle": null
+  "last_completed_candle": "2026-12-16 10:00:00"
 }
