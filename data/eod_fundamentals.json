@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-22",
-  "generated_utc": "2026-12-22T17:59:11.138058+00:00",
+  "generated_utc": "2026-12-22T19:57:23.642047+00:00",
   "source": "Screener.in public company pages",
   "cache_valid_days": 7,
   "symbols_requested": 169,
@@ -100,7 +100,7 @@
       "company_name": "Aditya Birla Sun Life CRISIL Broad Based Gilt ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/ABGSEC/",
-      "fetched_utc": "2026-12-22T17:59:11.957952+00:00",
+      "fetched_utc": "2026-12-22T19:57:24.386617+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -146,7 +146,7 @@
       "company_name": "Aditya Birla Sun Life Crisil Liquid Overnight ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/ABSLLIQUID/",
-      "fetched_utc": "2026-12-22T17:59:13.470703+00:00",
+      "fetched_utc": "2026-12-22T19:57:25.876828+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -754,7 +754,7 @@
       "company_name": "Angel One Nifty 1D Rate Liquid ETF - Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/AONELIQUID/",
-      "fetched_utc": "2026-12-22T17:59:22.148073+00:00",
+      "fetched_utc": "2026-12-22T19:57:27.366490+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -1238,7 +1238,7 @@
       "company_name": "Bharat Bond ETF - April 2032",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/BBETF0432/",
-      "fetched_utc": "2026-12-22T17:59:25.462318+00:00",
+      "fetched_utc": "2026-12-22T19:57:28.857444+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -1714,7 +1714,7 @@
       "company_name": "ICICI Prudential BSE Liquid Rate ETF - Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/CASHIETF/",
-      "fetched_utc": "2026-12-22T17:59:26.976572+00:00",
+      "fetched_utc": "2026-12-22T19:57:30.349216+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -2549,7 +2549,7 @@
       "company_name": "Mirae Asset BSE India Defence ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/DEFENCE/",
-      "fetched_utc": "2026-12-22T17:59:37.517946+00:00",
+      "fetched_utc": "2026-12-22T19:57:31.841149+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -3014,7 +3014,7 @@
       "company_name": "Bharat Bond ETF - April 2030",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/EBBETF0430/",
-      "fetched_utc": "2026-12-22T17:59:42.679320+00:00",
+      "fetched_utc": "2026-12-22T19:57:33.332079+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -3060,7 +3060,7 @@
       "company_name": "Bharat Bond ETF - April 2033",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/EBBETF0433/",
-      "fetched_utc": "2026-12-22T17:59:44.191852+00:00",
+      "fetched_utc": "2026-12-22T19:57:34.836066+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -3325,7 +3325,7 @@
       "company_name": "Edelweiss Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/ELIQUID/",
-      "fetched_utc": "2026-12-22T17:59:47.507818+00:00",
+      "fetched_utc": "2026-12-22T19:57:36.333890+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -3801,7 +3801,7 @@
       "company_name": "UTI Nifty 5 yr Benchmark G-Sec ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GILT5BETA/",
-      "fetched_utc": "2026-12-22T17:59:52.618784+00:00",
+      "fetched_utc": "2026-12-22T19:57:37.826169+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -3847,7 +3847,7 @@
       "company_name": "Nippon India ETF Nifty 5 Yr Benchmark GSec",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GILT5YBEES/",
-      "fetched_utc": "2026-12-22T17:59:54.133664+00:00",
+      "fetched_utc": "2026-12-22T19:57:39.317833+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4184,7 +4184,7 @@
       "company_name": "Groww Nifty India Defence ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GROWWDEFNC/",
-      "fetched_utc": "2026-12-22T17:59:59.260570+00:00",
+      "fetched_utc": "2026-12-22T19:57:40.809104+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4230,7 +4230,7 @@
       "company_name": "Groww BSE Hospitals ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GROWWHOSPI/",
-      "fetched_utc": "2026-12-22T18:00:00.775759+00:00",
+      "fetched_utc": "2026-12-22T19:57:42.302171+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4276,7 +4276,7 @@
       "company_name": "Groww Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GROWWLIQID/",
-      "fetched_utc": "2026-12-22T18:00:02.325010+00:00",
+      "fetched_utc": "2026-12-22T19:57:43.794003+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4322,7 +4322,7 @@
       "company_name": "Aditya Birla Sun Life Crisil 10 Year Gilt ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GSEC10ABSL/",
-      "fetched_utc": "2026-12-22T18:00:03.837570+00:00",
+      "fetched_utc": "2026-12-22T19:57:45.285190+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4368,7 +4368,7 @@
       "company_name": "ICICI Prudential Nifty 10 yr Benchmark G-Sec ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GSEC10IETF/",
-      "fetched_utc": "2026-12-22T18:00:05.350904+00:00",
+      "fetched_utc": "2026-12-22T19:57:46.776585+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4414,7 +4414,7 @@
       "company_name": "Mirae Asset Nifty 8-13 Yr G-Sec ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GSEC10YEAR/",
-      "fetched_utc": "2026-12-22T18:00:06.863871+00:00",
+      "fetched_utc": "2026-12-22T19:57:48.268090+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4460,7 +4460,7 @@
       "company_name": "ICICI Prudential Nifty 5 Yr Benchmark G-Sec ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/GSEC5IETF/",
-      "fetched_utc": "2026-12-22T18:00:08.376023+00:00",
+      "fetched_utc": "2026-12-22T19:57:49.759669+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4711,7 +4711,7 @@
       "company_name": "HDFC Nifty 1D Rate Liquid ETF-Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/HDFCLIQUID/",
-      "fetched_utc": "2026-12-22T18:00:11.745447+00:00",
+      "fetched_utc": "2026-12-22T19:57:51.253951+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -4757,7 +4757,7 @@
       "company_name": "ICICI Prudential Healthcare ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/HEALTHIETF/",
-      "fetched_utc": "2026-12-22T18:00:13.258358+00:00",
+      "fetched_utc": "2026-12-22T19:57:52.746476+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -5168,7 +5168,7 @@
       "company_name": "Mirae ANfy200 Mom. 30 Plus 8-13 yr GSec 50:50 ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/HYBRIDETF/",
-      "fetched_utc": "2026-12-22T18:00:20.216440+00:00",
+      "fetched_utc": "2026-12-22T19:57:54.235856+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6210,7 +6210,7 @@
       "company_name": "Nippon India Nifty 1D Rate Liquid ETF - Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQGRWBEES/",
-      "fetched_utc": "2026-12-22T18:00:39.792432+00:00",
+      "fetched_utc": "2026-12-22T19:57:55.726513+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6256,7 +6256,7 @@
       "company_name": "Mirae Asset Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUID/",
-      "fetched_utc": "2026-12-22T18:00:41.306093+00:00",
+      "fetched_utc": "2026-12-22T19:57:57.238938+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6302,7 +6302,7 @@
       "company_name": "Kotak Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUID1/",
-      "fetched_utc": "2026-12-22T18:00:42.825205+00:00",
+      "fetched_utc": "2026-12-22T19:57:58.730367+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6348,7 +6348,7 @@
       "company_name": "DSP BSE Liquid Rate ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDADD/",
-      "fetched_utc": "2026-12-22T18:00:44.337454+00:00",
+      "fetched_utc": "2026-12-22T19:58:00.242672+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6394,7 +6394,7 @@
       "company_name": "Nippon India ETF Nifty 1D Rate Liquid BeES",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDBEES/",
-      "fetched_utc": "2026-12-22T18:00:45.856705+00:00",
+      "fetched_utc": "2026-12-22T19:58:01.736783+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6440,7 +6440,7 @@
       "company_name": "UTI Nifty 1D Rate Liquid ETF - Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDBETA/",
-      "fetched_utc": "2026-12-22T18:00:47.375290+00:00",
+      "fetched_utc": "2026-12-22T19:58:03.271688+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6486,7 +6486,7 @@
       "company_name": "Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDBETF/",
-      "fetched_utc": "2026-12-22T18:00:48.890598+00:00",
+      "fetched_utc": "2026-12-22T19:58:04.763627+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6532,7 +6532,7 @@
       "company_name": "Zerodha CASE Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDCASE/",
-      "fetched_utc": "2026-12-22T18:00:50.405772+00:00",
+      "fetched_utc": "2026-12-22T19:58:06.254248+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6578,7 +6578,7 @@
       "company_name": "DSP BlackRock Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDETF/",
-      "fetched_utc": "2026-12-22T18:00:51.920241+00:00",
+      "fetched_utc": "2026-12-22T19:58:07.775715+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6624,7 +6624,7 @@
       "company_name": "ICICI Prudential BSE Liquid Rate ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDIETF/",
-      "fetched_utc": "2026-12-22T18:00:53.432802+00:00",
+      "fetched_utc": "2026-12-22T19:58:09.265754+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6670,7 +6670,7 @@
       "company_name": "Mirae Asset Nifty 1D Rate Liquid ETF-Growth",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDPLUS/",
-      "fetched_utc": "2026-12-22T18:00:54.945038+00:00",
+      "fetched_utc": "2026-12-22T19:58:10.784908+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6716,7 +6716,7 @@
       "company_name": "SBI Nifty 1D Rate Liquid ETF - IDCW",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDSBI/",
-      "fetched_utc": "2026-12-22T18:00:56.465405+00:00",
+      "fetched_utc": "2026-12-22T19:58:12.275531+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -6762,7 +6762,7 @@
       "company_name": "Shriram Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/LIQUIDSHRI/",
-      "fetched_utc": "2026-12-22T18:00:57.978577+00:00",
+      "fetched_utc": "2026-12-22T19:58:13.767254+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -7681,7 +7681,7 @@
       "company_name": "Motilal Oswal Nifty Capital Market ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/MOCAPITAL/",
-      "fetched_utc": "2026-12-22T18:01:10.363692+00:00",
+      "fetched_utc": "2026-12-22T19:58:15.258499+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -7727,7 +7727,7 @@
       "company_name": "Motilal Oswal Nifty India Defence ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/MODEFENCE/",
-      "fetched_utc": "2026-12-22T18:01:11.878323+00:00",
+      "fetched_utc": "2026-12-22T19:58:16.749236+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -7841,7 +7841,7 @@
       "company_name": "Motilal Oswal BSE Healthcare ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/MOHEALTH/",
-      "fetched_utc": "2026-12-22T18:01:15.174415+00:00",
+      "fetched_utc": "2026-12-22T19:58:18.241125+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -7960,7 +7960,7 @@
       "company_name": "Motilal Oswal Nifty 500 Momentum 50 ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/MOMENTUM50/",
-      "fetched_utc": "2026-12-22T18:01:18.473625+00:00",
+      "fetched_utc": "2026-12-22T19:58:19.732278+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -9171,7 +9171,7 @@
       "company_name": "SBI Nifty 10 yr Benchmark G-Sec ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/SBI10YGILT/",
-      "fetched_utc": "2026-12-22T18:01:34.428989+00:00",
+      "fetched_utc": "2026-12-22T19:58:21.223002+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -9217,7 +9217,7 @@
       "company_name": "SBI BSE India Defence ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/SBIDEFETF/",
-      "fetched_utc": "2026-12-22T18:01:35.946534+00:00",
+      "fetched_utc": "2026-12-22T19:58:22.712288+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -9263,7 +9263,7 @@
       "company_name": "SBI Nifty 1D Rate Liquid ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/SBILIQETF/",
-      "fetched_utc": "2026-12-22T18:01:37.460342+00:00",
+      "fetched_utc": "2026-12-22T19:58:24.203838+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
@@ -10414,7 +10414,7 @@
       "company_name": "DSP Nifty Top 10 Equal Weight ETF",
       "source": "Screener.in",
       "source_url": "https://www.screener.in/company/TOP10ADD/",
-      "fetched_utc": "2026-12-22T18:01:56.996243+00:00",
+      "fetched_utc": "2026-12-22T19:58:25.714267+00:00",
       "ratios_as_displayed": {
         "Market Cap": "",
         "Current Price": "",
