@@ -1,7 +1,7 @@
 {
   "meta": {
     "status": "live",
-    "last_updated_utc": "2026-12-29T20:54:22.542161Z",
+    "last_updated_utc": "2026-12-30T23:14:33.526106Z",
     "sources": [
       "NSE FII/FPI & DII trading activity (provisional)",
       "NSE CM-UDiFF bhavcopy",
@@ -35,12 +35,21 @@
     },
     {
       "week_ending": "2027-01-01",
-      "fii": 6028.960000000001,
-      "dii": -2535.94,
-      "sessions": 2
+      "fii": 5659.880000000001,
+      "dii": -56.56000000000006,
+      "sessions": 3
     }
   ],
   "daily": [
+    {
+      "date": "30-Dec-2026",
+      "fii_buy": 13379.39,
+      "fii_sell": 13748.47,
+      "fii_net": -369.08,
+      "dii_buy": 43576.54,
+      "dii_sell": 41097.16,
+      "dii_net": 2479.38
+    },
     {
       "date": "29-Dec-2026",
       "fii_buy": 13090.16,
