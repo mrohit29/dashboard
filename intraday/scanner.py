@@ -143,7 +143,7 @@ def check_market_regime():
 # ==========================================
 # 🚀 REGIME-AWARE PRICE-ACTION ENGINE
 # ==========================================
-def analyze_stock(symbol):
+def analyze_stock(symbol, candle_cutoff):
     time.sleep(random.uniform(0.1, 0.5))
 
     try:
@@ -154,17 +154,19 @@ def analyze_stock(symbol):
         if df.empty or len(df) < 376:
             return
 
-        # 🟢 THE FIX: Drop the actively forming live candle!
-        # Guarantees that ALL conditions (ORB, 5-Day High, VWAP, Volume)
-        # are evaluated strictly on the CLOSE of the last completed 5-min candle.
-        df = df.iloc[:-1]
-
         if df.index.tz is None:
             df.index = df.index.tz_localize('UTC').tz_convert(IST)
         else:
             df.index = df.index.tz_convert(IST)
 
-        now_ist = datetime.now(IST)
+        # Yahoo 5-minute candle timestamps represent candle start times.
+        # Use one shared cutoff for every stock in this scan.
+        df = df[df.index < candle_cutoff]
+
+        if df.empty or len(df) < 376:
+            return
+
+        now_ist = candle_cutoff
 
         # Technical Foundations
         df['VWAP'] = ta.vwap(df['High'], df['Low'], df['Close'], df['Volume'])
@@ -279,34 +281,36 @@ def main():
 
     while True:
         now_ist = datetime.now(IST)
-
-        is_weekday = now_ist.weekday() < 5
-        # Dynamic Market Window Check (09:00 - 15:30 IST)
-        is_market_hours = (9 <= now_ist.hour < 15) or (now_ist.hour == 15 and now_ist.minute < 30)
-
-        if not is_weekday:
+        if now_ist.weekday() >= 5:
             print(f"[{now_ist.strftime('%H:%M:%S')}] Weekend State. Hibernating for 1 hour...")
             time.sleep(3600)
             continue
 
-        if not is_market_hours:
-            print(f"[{now_ist.strftime('%H:%M:%S')}] Market Closed (Standard Hours: 9:00 AM - 3:30 PM). Waiting...")
+        # Schedule shortly after each 5-minute boundary.
+        minute_bucket = (now_ist.minute // 5) * 5
+        next_boundary = now_ist.replace(second=0, microsecond=0)
+        next_boundary = next_boundary.replace(minute=minute_bucket) + pd.Timedelta(minutes=5)
+        scan_time = next_boundary + pd.Timedelta(seconds=10)
+        wait_seconds = (scan_time - now_ist).total_seconds()
+        if wait_seconds > 0:
+            time.sleep(wait_seconds)
+
+        scan_now = datetime.now(IST)
+        candle_cutoff = next_boundary
+
+        # Keep scans within the regular NSE session.
+        if scan_now.time() < datetime.strptime("09:20", "%H:%M").time():
+            continue
+        if scan_now.time() >= datetime.strptime("15:30", "%H:%M").time():
+            print(f"[{scan_now.strftime('%H:%M:%S')}] Market Closed. Waiting for next session...")
             time.sleep(300)
             continue
 
-        # Log Nifty state strictly for visibility, trend filtering is removed
-        market_state = check_market_regime()
-        print(f"[{now_ist.strftime('%H:%M:%S')}]")
+        print(f"[{scan_now.strftime('%H:%M:%S')}] Scanning completed candle before {candle_cutoff.strftime('%H:%M:%S')}")
 
-    # print(f"[{now_ist.strftime('%H:%M:%S')}] MACRO ENVIRONMENT: NIFTY IS {market_state} | Scanning all assets independently...")
-
-        # Process the entire list dynamically
         with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
-            futures = [executor.submit(analyze_stock, symbol) for symbol in WATCHLIST]
+            futures = [executor.submit(analyze_stock, symbol, candle_cutoff) for symbol in WATCHLIST]
             concurrent.futures.wait(futures)
-
-        # print("Scan sequence complete. Waiting for next 5-minute close...\n")
-        time.sleep(300)
 
 if __name__ == "__main__":
     main()
