@@ -84,7 +84,7 @@ def send_telegram_status(message):
             logging.error(f"Failed to send Telegram status message to {chat_id}: {e}")
 
 # Fixed parameters: Consolidated down to match the 8 parameters being passed
-def send_telegram_alert(symbol, direction, score, entry, sl, target, risk_pct, candle_time):
+def send_telegram_alert(symbol, direction, score, entry, sl, target, risk_pct, candle_time, atr_value=None, atr_pct=None):
     if not TELEGRAM_CHAT_IDS or "YOUR_" in TELEGRAM_TOKEN:
         return
 
@@ -94,6 +94,7 @@ def send_telegram_alert(symbol, direction, score, entry, sl, target, risk_pct, c
         f"{icon} {direction} ALERT: {symbol} | Score: {score}/3\n"
         f"Entry: ₹{entry:.2f} | SL: ₹{sl:.2f} | Target: ₹{target:.2f}\n"
         f"Struct Risk: {risk_pct:.2f}%\n"
+        f"ATR(14): ₹{atr_value:.2f} ({atr_pct:.2f}%)\n" if atr_value is not None and atr_pct is not None else ""
         # f"Passed: {', '.join(passed_conditions)}\n"
         # f"Gatekeepers: 30-Min ORB ✅ + 5-Day Macro ✅\n"
         f"Candle Time: {candle_time}"
@@ -169,6 +170,7 @@ def analyze_stock(symbol):
         # ATR(14) is used only as the fallback stop distance when no recent
         # opposite-colour candle provides a structural stop.
         df['ATR'] = ta.atr(df['High'], df['Low'], df['Close'], length=14)
+        df['ATR_PCT'] = (df['ATR'] / df['Close']) * 100
         df['Vol_SMA_Short'] = df['Volume'].rolling(window=20).mean()
         df['Vol_SMA_5Day'] = df['Volume'].rolling(window=375).mean()
 
@@ -218,7 +220,7 @@ def analyze_stock(symbol):
 
                 # print(f"🟢 LONG ALERT: {clean_symbol} | Score: {score_bull}/3 | Risk: {risk_pct:.2f}%", flush=True)
                 #     logging.info(f"LONG TRIGGERED: {clean_symbol} at {price:.2f}")
-                    send_telegram_alert(clean_symbol, "LONG", score_bull, price, sl, target, risk_pct, exact_candle_time)
+                    send_telegram_alert(clean_symbol, "LONG", score_bull, price, sl, target, risk_pct, exact_candle_time, latest['ATR'], latest['ATR_PCT'])
                     active_longs.add(symbol)
         else:
             if symbol in active_longs: active_longs.remove(symbol)
@@ -251,7 +253,7 @@ def analyze_stock(symbol):
 
                 # print(f"🔴 SHORT ALERT: {clean_symbol} | Score: {score_bear}/3 | Risk: {risk_pct:.2f}%", flush=True)
                     # logging.info(f"SHORT TRIGGERED: {clean_symbol} at {price:.2f}")
-                    send_telegram_alert(clean_symbol, "SHORT", score_bear, price, sl, target, risk_pct, exact_candle_time)
+                    send_telegram_alert(clean_symbol, "SHORT", score_bear, price, sl, target, risk_pct, exact_candle_time, latest['ATR'], latest['ATR_PCT'])
                     active_shorts.add(symbol)
         else:
             if symbol in active_shorts: active_shorts.remove(symbol)
