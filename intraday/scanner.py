@@ -201,7 +201,7 @@ def analyze_stock(symbol, candle_cutoff):
         score_bull = 0
         if price > latest['VWAP']: score_bull += 1
         if latest['Volume'] > (1.5 * latest['Vol_SMA_Short']): score_bull += 1
-        if latest['Volume'] > (2.0 * latest['Vol_SMA_5Day']): score_bull += 1
+        if latest['Volume'] > (1.5 * latest['Vol_SMA_5Day']): score_bull += 1
 
         is_orb_long = price > orb_high
         is_5d_long = price > latest['Res_5D']
@@ -234,7 +234,7 @@ def analyze_stock(symbol, candle_cutoff):
         score_bear = 0
         if price < latest['VWAP']: score_bear += 1
         if latest['Volume'] > (1.5 * latest['Vol_SMA_Short']): score_bear += 1
-        if latest['Volume'] > (2.0 * latest['Vol_SMA_5Day']): score_bear += 1
+        if latest['Volume'] > (1.5 * latest['Vol_SMA_5Day']): score_bear += 1
 
         is_orb_short = price < orb_low
         is_5d_short = price < latest['Sup_5D']
