@@ -6,6 +6,7 @@ import time
 import random
 import logging
 import os
+import json
 from datetime import datetime
 import pytz
 import concurrent.futures
@@ -28,6 +29,37 @@ TELEGRAM_CHAT_IDS = [
 
 active_longs = set()
 active_shorts = set()
+
+# Persist one alert per symbol and direction per trading day across restarts.
+ALERT_STATE_FILE = os.getenv("INTRADAY_ALERT_STATE", "intraday_alert_state.json")
+
+def load_alert_state():
+    today = datetime.now(IST).date().isoformat()
+    try:
+        with open(ALERT_STATE_FILE, "r", encoding="utf-8") as f:
+            state = json.load(f)
+        if state.get("date") == today:
+            return {
+                "date": today,
+                "LONG": set(state.get("LONG", [])),
+                "SHORT": set(state.get("SHORT", [])),
+            }
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        pass
+    return {"date": today, "LONG": set(), "SHORT": set()}
+
+alerted_today = load_alert_state()
+
+def save_alert_state():
+    state = {
+        "date": alerted_today["date"],
+        "LONG": sorted(alerted_today["LONG"]),
+        "SHORT": sorted(alerted_today["SHORT"]),
+    }
+    tmp_path = ALERT_STATE_FILE + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=2)
+    os.replace(tmp_path, ALERT_STATE_FILE)
 
 WATCHLIST = [
     "AARTIIND.NS", "ABB.NS", "ABBOTINDIA.NS", "ABCAPITAL.NS", "ABFRL.NS", "ACC.NS", "ADANIENT.NS", "ADANIPORTS.NS",
@@ -204,7 +236,7 @@ def analyze_stock(symbol):
         is_5d_long = price > latest['Res_5D']
 
         if score_bull >= MIN_SCORE and is_orb_long and is_5d_long:
-            if symbol not in active_longs:
+            if symbol not in alerted_today["LONG"]:
                 sl = None
                 for j in range(len(df)-2, max(0, len(df)-22), -1):
                     prev_candle = df.iloc[j]
@@ -223,6 +255,8 @@ def analyze_stock(symbol):
                 # print(f"🟢 LONG ALERT: {clean_symbol} | Score: {score_bull}/3 | Risk: {risk_pct:.2f}%", flush=True)
                 #     logging.info(f"LONG TRIGGERED: {clean_symbol} at {price:.2f}")
                     send_telegram_alert(clean_symbol, "LONG", score_bull, price, sl, target, risk_pct, exact_candle_time, latest['ATR'], latest['ATR_PCT'])
+                    alerted_today["LONG"].add(symbol)
+                    save_alert_state()
                     active_longs.add(symbol)
         else:
             if symbol in active_longs: active_longs.remove(symbol)
@@ -237,7 +271,7 @@ def analyze_stock(symbol):
         is_5d_short = price < latest['Sup_5D']
 
         if score_bear >= MIN_SCORE and is_orb_short and is_5d_short:
-            if symbol not in active_shorts:
+            if symbol not in alerted_today["SHORT"]:
                 sl = None
                 for j in range(len(df)-2, max(0, len(df)-22), -1):
                     prev_candle = df.iloc[j]
@@ -256,6 +290,8 @@ def analyze_stock(symbol):
                 # print(f"🔴 SHORT ALERT: {clean_symbol} | Score: {score_bear}/3 | Risk: {risk_pct:.2f}%", flush=True)
                     # logging.info(f"SHORT TRIGGERED: {clean_symbol} at {price:.2f}")
                     send_telegram_alert(clean_symbol, "SHORT", score_bear, price, sl, target, risk_pct, exact_candle_time, latest['ATR'], latest['ATR_PCT'])
+                    alerted_today["SHORT"].add(symbol)
+                    save_alert_state()
                     active_shorts.add(symbol)
         else:
             if symbol in active_shorts: active_shorts.remove(symbol)
