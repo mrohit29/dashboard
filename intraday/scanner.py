@@ -171,8 +171,10 @@ def analyze_stock(symbol):
         # opposite-colour candle provides a structural stop.
         df['ATR'] = ta.atr(df['High'], df['Low'], df['Close'], length=14)
         df['ATR_PCT'] = (df['ATR'] / df['Close']) * 100
-        df['Vol_SMA_Short'] = df['Volume'].rolling(window=20).mean()
-        df['Vol_SMA_5Day'] = df['Volume'].rolling(window=375).mean()
+        # Compare the latest completed candle only with prior candles.
+        # Shift by one so the current candle cannot inflate its own volume baseline.
+        df['Vol_SMA_Short'] = df['Volume'].shift(1).rolling(window=20).mean()
+        df['Vol_SMA_5Day'] = df['Volume'].shift(1).rolling(window=375).mean()
 
         df['Res_5D'] = df['High'].rolling(window=375).max().shift(1)
         df['Sup_5D'] = df['Low'].rolling(window=375).min().shift(1)
