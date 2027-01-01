@@ -1,11 +1,10 @@
 {
   "ok": false,
   "errors": [
-    "FII/DII: No usable FII/DII secondary source: Response ended prematurely",
     "Stock screen: Screener institutional table not found"
   ],
   "warnings": [
     "No newer CDSL snapshot fetched: 403 Client Error: Forbidden for url: https://www.cdslindia.com/Publications/ForeignPortInvestor.html"
   ],
-  "updated_utc": "2027-01-01T15:17:34.289989Z"
+  "updated_utc": "2027-01-01T20:57:30.200742Z"
 }
