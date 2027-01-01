@@ -279,7 +279,7 @@ def main():
 
     now_ist = datetime.now(IST)
     logging.info(f"--- {now_ist.strftime('%Y-%m-%d %H:%M:%S')} --- " + startup_msg)
-    send_telegram_status(f"🚀 BOT ONLINE: {startup_msg}\\nTelegram notifications are connected.")
+    send_telegram_status(f"🚀 BOT ONLINE: {startup_msg}\nTelegram notifications are connected.")
 
     while True:
         now_ist = datetime.now(IST)
