@@ -89,7 +89,7 @@ def send_telegram_status(message):
 
 # Fixed parameters: Consolidated down to match the 8 parameters being passed
 def send_telegram_alert(symbol, direction, score, entry, sl, target, risk_pct, candle_time, atr_value=None, atr_pct=None):
-    if not TELEGRAM_CHAT_IDS or "YOUR_" in TELEGRAM_TOKEN:
+    if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_IDS:
         return
 
     icon = "🟢" if direction == "LONG" else "🔴"
