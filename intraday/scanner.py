@@ -1,6 +1,6 @@
 import yfinance as yf
 import pandas as pd
-import pandas_ta as ta
+import pandas_ta_classic as ta
 import requests
 import time
 import random
@@ -22,8 +22,7 @@ TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 # 🟢 HARDCODED MULTI-USER LIST
 # Replace these placeholder numbers with your actual Telegram Chat IDs
 TELEGRAM_CHAT_IDS = [
-    "808482091",
-    "8240447672"
+    "808482091"
 ]
 
 active_longs = set()
@@ -72,7 +71,7 @@ logging.basicConfig(
 # 📱 TELEGRAM NOTIFICATION ENGINE
 # ==========================================
 def send_telegram_status(message):
-    if not TELEGRAM_CHAT_IDS or "YOUR_" in TELEGRAM_TOKEN:
+    if not TELEGRAM_TOKEN or not TELEGRAM_CHAT_IDS:
         return
 
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
@@ -80,7 +79,11 @@ def send_telegram_status(message):
     for chat_id in TELEGRAM_CHAT_IDS:
         payload = {'chat_id': chat_id, 'text': message}
         try:
-            requests.post(url, data=payload, timeout=5)
+            res = requests.post(url, data=payload, timeout=5)
+            if res.status_code != 200:
+                logging.error(f"Telegram status API error for {chat_id}: {res.text}")
+            else:
+                logging.info(f"Telegram status message delivered to {chat_id}")
         except Exception as e:
             logging.error(f"Failed to send Telegram status message to {chat_id}: {e}")
 
@@ -95,10 +98,9 @@ def send_telegram_alert(symbol, direction, score, entry, sl, target, risk_pct, c
         f"{icon} {direction} ALERT: {symbol} | Score: {score}/3\n"
         f"Entry: ₹{entry:.2f} | SL: ₹{sl:.2f} | Target: ₹{target:.2f}\n"
         f"Struct Risk: {risk_pct:.2f}%\n"
-        f"ATR(14): ₹{atr_value:.2f} ({atr_pct:.2f}%)\n" if atr_value is not None and atr_pct is not None else ""
-        # f"Passed: {', '.join(passed_conditions)}\n"
-        # f"Gatekeepers: 30-Min ORB ✅ + 5-Day Macro ✅\n"
-        f"Candle Time: {candle_time}"
+        + (f"ATR(14): ₹{atr_value:.2f} ({atr_pct:.2f}%)\n"
+           if atr_value is not None and atr_pct is not None else "")
+        + f"Candle Time: {candle_time}"
     )
 
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
@@ -277,7 +279,7 @@ def main():
 
     now_ist = datetime.now(IST)
     logging.info(f"--- {now_ist.strftime('%Y-%m-%d %H:%M:%S')} --- " + startup_msg)
-    # send_telegram_status(f"🚀 BOT ONLINE: {startup_msg}")
+    send_telegram_status(f"🚀 BOT ONLINE: {startup_msg}\\nTelegram notifications are connected.")
 
     while True:
         now_ist = datetime.now(IST)
